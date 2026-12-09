@@ -1,0 +1,7 @@
+/*
+!/.gitignore
+!/README.md
+!/RESULTS.md
+!/experiments/
+/experiments/*
+!/experiments/*.md
