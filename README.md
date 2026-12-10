@@ -7,7 +7,8 @@ This project evaluates whether fine-tuning NVIDIA Nemotron 3.5 Transcribe improv
 - [Experiment setup](experiments/001-appen-lora.md)
 - [Checkpoint validation and generation-limit follow-up](experiments/002-checkpoint-validation.md)
 - [Decoding stability and LibriSpeech check](experiments/003-decoding-stability.md)
-- [Download the presentation with speaker notes](presentations/MedTerm-90-Transcribe-Evaluation.pptx)
+- [Download the detailed study presentation with prompts and speaker notes](presentations/MedTerm-90-Transcribe-Detailed-Study.pptx)
+- [Download the original held-out evaluation presentation](presentations/MedTerm-90-Transcribe-Evaluation.pptx)
 
 ## Dataset
 

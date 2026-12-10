@@ -6,6 +6,7 @@
 !/presentations/
 /presentations/*
 !/presentations/MedTerm-90-Transcribe-Evaluation.pptx
+!/presentations/MedTerm-90-Transcribe-Detailed-Study.pptx
 !/experiments/
 /experiments/*
 !/experiments/*.md
