@@ -2,6 +2,10 @@
 !/.gitignore
 !/README.md
 !/RESULTS.md
+!/STUDY.md
+!/presentations/
+/presentations/*
+!/presentations/MedTerm-90-Transcribe-Evaluation.pptx
 !/experiments/
 /experiments/*
 !/experiments/*.md

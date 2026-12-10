@@ -2,8 +2,10 @@
 
 This project evaluates whether fine-tuning NVIDIA Nemotron 3.5 Transcribe improves verbatim English medical dictation while preserving general-English transcription accuracy. The first experiment uses Appen MedTerm-90 for supervised adaptation.
 
+- [Study report and presenter brief](STUDY.md)
+- [Evaluation results](RESULTS.md)
 - [Experiment setup](experiments/001-appen-lora.md)
-- [Progress and results](RESULTS.md)
+- [Download the presentation with speaker notes](presentations/MedTerm-90-Transcribe-Evaluation.pptx)
 
 ## Dataset
 
